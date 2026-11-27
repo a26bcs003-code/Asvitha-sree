@@ -1,0 +1,336 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Asvitha Sree | Personal Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <a href="#home" class="logo">AS<span>.</span></a>
+
+        <button class="menu-toggle" id="menuToggle"
+                aria-label="Open navigation" aria-expanded="false">☰</button>
+
+        <ul id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#certifications">Certifications</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <button id="themeToggle" class="theme-btn"
+                aria-label="Switch to light mode">☼</button>
+    </nav>
+</header>
+
+<main>
+
+    <!-- HOME SECTION -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <p class="welcome">WELCOME TO MY PORTFOLIO</p>
+            <p>Hello, I'm</p>
+
+            <h1>Asvitha <span>Sree</span></h1>
+
+            <h2>I'm a <span id="typing"></span><span class="cursor">|</span></h2>
+
+            <p class="intro">
+                I am a passionate college student interested in
+                web development, programming and artificial intelligence.
+                I love learning new technologies and creating innovative
+                digital experiences.
+            </p>
+
+            <div class="buttons">
+                <a href="#projects" class="btn">View Projects ↗</a>
+                <a href="#contact" class="btn secondary">Contact Me</a>
+            </div>
+
+            <div class="social-links">
+                <a href="https://github.com/" target="_blank"
+                   rel="noopener noreferrer">GitHub</a>
+                <a href="https://linkedin.com/" target="_blank"
+                   rel="noopener noreferrer">LinkedIn</a>
+                <a href="https://instagram.com/" target="_blank"
+                   rel="noopener noreferrer">Instagram</a>
+            </div>
+        </div>
+
+        <div class="hero-image">
+            <!-- Replace with your own profile photo -->
+            <img src="profile.jpg" alt="Asvitha Sree profile photo">
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="section">
+        <p class="subtitle">GET TO KNOW ME</p>
+        <h2 class="section-title">About <span>Me</span></h2>
+
+        <div class="about-content">
+            <img src="profile.jpg" alt="Asvitha Sree">
+
+            <div>
+                <h3>Hello! I'm Asvitha Sree</h3>
+
+                <p>
+                    I am a college student with a strong interest in
+                    technology, web development and creative design.
+                    I enjoy exploring new tools, learning programming
+                    languages and developing useful applications.
+                </p>
+
+                <h3>Career Objective</h3>
+
+                <p>
+                    To become a skilled software developer and work
+                    in an innovative environment where I can improve
+                    my technical knowledge, develop my abilities and
+                    contribute to meaningful projects.
+                </p>
+
+                <h3>My Interests</h3>
+
+                <div class="interests">
+                    <span>Web Development</span>
+                    <span>Programming</span>
+                    <span>Artificial Intelligence</span>
+                    <span>UI/UX Design</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS SECTION -->
+    <section id="skills" class="section">
+        <p class="subtitle">MY TECHNICAL ABILITIES</p>
+        <h2 class="section-title">My <span>Skills</span></h2>
+
+        <div class="skills-container">
+
+            <div class="skill">
+                <h3>HTML <span>90%</span></h3>
+                <div class="progress">
+                    <div class="progress-bar" data-width="90%"></div>
+                </div>
+            </div>
+
+            <div class="skill">
+                <h3>CSS <span>85%</span></h3>
+                <div class="progress">
+                    <div class="progress-bar" data-width="85%"></div>
+                </div>
+            </div>
+
+            <div class="skill">
+                <h3>JavaScript <span>75%</span></h3>
+                <div class="progress">
+                    <div class="progress-bar" data-width="75%"></div>
+                </div>
+            </div>
+
+            <div class="skill">
+                <h3>Python <span>70%</span></h3>
+                <div class="progress">
+                    <div class="progress-bar" data-width="70%"></div>
+                </div>
+            </div>
+
+            <div class="skill">
+                <h3>Artificial Intelligence <span>65%</span></h3>
+                <div class="progress">
+                    <div class="progress-bar" data-width="65%"></div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- EDUCATION SECTION -->
+    <section id="education" class="section">
+        <p class="subtitle">MY ACADEMIC JOURNEY</p>
+        <h2 class="section-title">My <span>Education</span></h2>
+
+        <div class="timeline">
+
+            <div class="education-card">
+                <span class="year">2023 - 2026</span>
+                <h3>College Education</h3>
+                <h4>ABC College of Arts and Science</h4>
+                <p>B.Sc. Computer Science</p>
+            </div>
+
+            <div class="education-card">
+                <span class="year">2021 - 2023</span>
+                <h3>Higher Secondary Education</h3>
+                <h4>Sample Higher Secondary School</h4>
+                <p>Higher Secondary Education</p>
+            </div>
+
+            <div class="education-card">
+                <span class="year">2019 - 2021</span>
+                <h3>School Education</h3>
+                <h4>Sample School</h4>
+                <p>Secondary School Education</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects" class="section">
+        <p class="subtitle">MY RECENT WORK</p>
+        <h2 class="section-title">My <span>Projects</span></h2>
+
+        <div class="projects-container">
+
+            <div class="project-card">
+                <div class="project-icon">🌐</div>
+                <h3>Personal Portfolio</h3>
+                <p>
+                    A responsive personal portfolio website to
+                    showcase my profile, technical skills,
+                    education and achievements.
+                </p>
+                <div class="tags">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>JavaScript</span>
+                </div>
+                <a href="https://github.com/" target="_blank"
+                   rel="noopener noreferrer">View Project ↗</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-icon">🤖</div>
+                <h3>AI Prompt Generator</h3>
+                <p>
+                    A web application that helps students generate
+                    effective AI prompts using role, task, context
+                    and output format.
+                </p>
+                <div class="tags">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>JavaScript</span>
+                </div>
+                <a href="https://github.com/" target="_blank"
+                   rel="noopener noreferrer">View Project ↗</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-icon">📚</div>
+                <h3>Student Management System</h3>
+                <p>
+                    A simple student management interface designed
+                    to display and organize student information.
+                </p>
+                <div class="tags">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>JavaScript</span>
+                </div>
+                <a href="https://github.com/" target="_blank"
+                   rel="noopener noreferrer">View Project ↗</a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CERTIFICATIONS SECTION -->
+    <section id="certifications" class="section">
+        <p class="subtitle">MY LEARNING JOURNEY</p>
+        <h2 class="section-title">Certifications & <span>Achievements</span></h2>
+
+        <div class="projects-container">
+
+            <div class="project-card">
+                <div class="project-icon">🏆</div>
+                <h3>Web Development</h3>
+                <p>Web Development Fundamentals Certificate.</p>
+                <span class="year">2025</span>
+            </div>
+
+            <div class="project-card">
+                <div class="project-icon">💻</div>
+                <h3>Python Programming</h3>
+                <p>Python Programming Essentials Certificate.</p>
+                <span class="year">2025</span>
+            </div>
+
+            <div class="project-card">
+                <div class="project-icon">🎓</div>
+                <h3>College Achievement</h3>
+                <p>Participation in a college-level project showcase.</p>
+                <span class="year">2024</span>
+            </div>
+
+        </div>
+
+        <p class="note">
+            Note: Replace sample certifications with your actual achievements.
+        </p>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="section">
+        <p class="subtitle">LET'S CONNECT</p>
+        <h2 class="section-title">Contact <span>Me</span></h2>
+
+        <div class="contact-info">
+            <p><strong>Email:</strong> your-email@example.com</p>
+            <p><strong>Phone:</strong> +91 XXXXX XXXXX</p>
+            <p><strong>Location:</strong> Coimbatore, Tamil Nadu</p>
+        </div>
+
+        <form id="contactForm" novalidate>
+            <input type="text" id="name"
+                   placeholder="Enter Your Name" required>
+
+            <input type="email" id="email"
+                   placeholder="Enter Your Email" required>
+
+            <textarea id="message" rows="5"
+                      placeholder="Enter Your Message"
+                      required minlength="10"></textarea>
+
+            <p id="formMessage" aria-live="polite"></p>
+
+            <button type="submit" class="btn">Send Message ↗</button>
+
+            <small>
+                Demo form only. It validates your details but does not
+                send real emails.
+            </small>
+        </form>
+    </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+    <h3>Asvitha <span>Sree</span></h3>
+
+    <div class="footer-socials">
+        <a href="https://github.com/">GitHub</a>
+        <a href="https://linkedin.com/">LinkedIn</a>
+        <a href="https://instagram.com/">Instagram</a>
+    </div>
+
+    <p>© <span id="year"></span> Asvitha Sree. All Rights Reserved.</p>
+
+    <a href="#home" class="back-top">Back to Top ↑</a>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
